@@ -1,0 +1,129 @@
+Class - 1
+===========
+
+    -> Service Now is NOT Just One Application, It's a Platform 
+    Thats Hosts Multiple Applications 
+
+        -> ITSM (Incident Management, Problem Management, Change Management etc)
+
+        -> HRSD (HR Processes, Employee Center, Employee Lifecycle etc)
+
+        -> ITAM (Hardware Model, Hardware Assets, Procurement etc)
+
+        -> ITOM (CMDB, Service Discovery, Service Mapping etc)
+
+    
+    -> ITOM 
+
+        -> IT Operations Management is a Suite Of Applications Within Service Now 
+        Thats Helps Organizations 
+
+            -> Discover, Map and Monitor their Organizations 
+            IT Infrastructure and IT Services.
+
+
+        -> IT Infrastructure 
+
+            -> The Foundation Layer (Hardware + Software) 
+            On Which Everything Runs 
+
+            -> Servers 
+
+                -> Physical Servers (On Premise Datacenter)
+
+                -> Virtual Machines (Virtualization Platforms VM Ware)
+
+                -> Cloud Servers (AWS Cloud) 
+
+                -> etc 
+
+            
+            -> Networking 
+
+                -> Routers 
+
+                -> Switches 
+
+                -> Firewalls 
+
+                -> etc 
+
+            
+            -> Operating Systems (System Softwares)
+
+                -> Windows 
+
+                -> Linux 
+
+                -> MacOS 
+
+            
+            -> Server Softwares 
+
+                -> Web Servers (Runs Web Applications)
+
+                -> Application Servers (API's)
+
+                -> Database Servers (MySQL/Postgres)
+
+                -> etc 
+
+        
+
+        -> IT Services
+
+            -> What The Business Actually Use and Delivers Services To Customers 
+
+                -> Banking Services 
+
+                -> Ecommerce Services 
+
+                -> Email Services 
+
+                -> etc 
+
+            -> NOTE: To Power IT Services, We Need IT Infrastructure
+
+            
+        -> Banking Services Like HDFC 
+
+            -> https://www.hdfc.bank.in 
+
+                -> Net Banking Services 
+
+                -> FASTag Services 
+
+                -> ForEx Card Services 
+
+                -> etc 
+
+            
+            -> Taking Net Banking Service 
+
+                -> Customer ID, Mobile Number, Email etc 
+
+                    -> Above Information Is Data 
+
+                        -> Data ?? 
+
+                            -> Data Is In Database Server 
+
+                        -> Where Is Database Server ?? 
+
+                            -> Database Can Be Inside Physical Server / Cloud Server etc 
+
+                        -> Where Is Server ?? 
+
+                            -> Server Is Inside Datacenter (OnPremise / Cloud)
+
+
+        -> NOTE: ITOM Bridges The Gap Between IT Infrastructure and Business Services
+        By Providing Visibility and Control Over Entire IT Environment.
+
+            -> https://zoomicon.wordpress.com/wp-content/uploads/2012/01/image7.png
+
+            -> https://storage.googleapis.com/support-forums-api/attachment/thread-52554312-21887343518195704.png
+
+            -> https://cdn.mos.cms.futurecdn.net/YrYMceJgTG4XB6dh5yYqxL.jpg
+
+            
